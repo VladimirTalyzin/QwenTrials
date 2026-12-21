@@ -2,6 +2,12 @@
 
 Small, reproducible experiments with Qwen4 generation settings and attention weights. The first question is practical. Can a short reasoning budget help Qwen4 produce correct JSON while keeping the entire completion within 256 tokens?
 
+## First measurements
+
+On the [12-case English suite](measurements/english.md), low reasoning improved exact JSON matches from 6/12 to 12/12 at the same 256-token limit. Median request time increased from 1.77 to 5.88 seconds. Adding the experimental adapter to the bounded profile left the score at 12/12. Run the suite on your own hardware before choosing a profile.
+
+[Experimental adapter and model license](https://github.com/VladimirTalyzin/QwenTrials/releases/tag/v0.1.0) | [Raw measurements](measurements/qwen4-english.csv)
+
 ## Quick start
 
 Use Python 3.12 and a local [llama.cpp b12977](https://github.com/ggml-org/llama.cpp/releases/tag/b12977) server with the [Q4_K_M release](https://huggingface.co/OpenUncensored/Qwen4-35B-A3B-Uncensored-GGUF/tree/81a0b3d826fcfb27cdc3a04ee91df94218a451d7). The tests do not require a model.
