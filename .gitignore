@@ -1,0 +1,18 @@
+# Private operational records and data are deliberately local.
+/private/
+/work/
+/results/
+/parts/
+/runtime/
+*.gguf
+*.safetensors
+*.bf16
+*.part
+*.zip
+*.log
+*.jsonl
+.env*
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
