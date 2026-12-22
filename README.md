@@ -2,6 +2,12 @@
 
 Small, reproducible experiments with Qwen4 generation settings and attention weights. The first question is practical. Can a short reasoning budget help Qwen4 produce correct JSON while keeping the entire completion within 256 tokens?
 
+## Independent answers and conditional review
+
+[Paired experiment and reproduction commands](measurements/paired.md) · [1024-token responses](measurements/paired-1024.csv) · [256-token responses](measurements/paired-256.csv)
+
+On 24 synthetic English problems with JSON Schema, a single audit prompt and a pair of solvers with conditional review each achieved 24/24 at 1024 tokens. The audit prompt used 46% less active time. With 256 tokens per solver, the paired method selected 13 correct answers. Two short attempts sometimes agreed on the same error. The scorer reconstructs each decision before applying the answer key. Both individual prompts are also scored separately to measure the value of review. You can replay the published traces without a model.
+
 ## First measurements
 
 On the [12-case English suite](measurements/english.md), low reasoning improved exact JSON matches from 6/12 to 12/12 at the same 256-token limit. Median request time increased from 1.77 to 5.88 seconds. Adding the experimental adapter to the bounded profile left the score at 12/12. Run the suite on your own hardware before choosing a profile.

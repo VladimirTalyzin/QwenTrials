@@ -1,0 +1,58 @@
+id,role,answer,finish,tokens,prompt,seconds,batch,request
+stock-1,A,"{""physical"": 64, ""free"": 59, ""can_fill"": true}",stop,223,159,12.281,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,cdfa8df7ba272e0a99249bd4be93ea29d4674b4263b9c4cda1db3aa7c740bd6d
+stock-1,B,"{
+  ""physical"": 64,
+  ""free"": 59,
+  ""can_fill"": true
+}",stop,223,200,10.968,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,4d322c19049a3293313bfb414ef85a3c96485d8f202095799f88993e854c0181
+stock-2,B,"{
+  ""physical"": 72,
+  ""free"": 69,
+  ""can_fill"": false
+}",stop,241,199,11.531,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,59825d11e7fda1ad556d08e42041a3cde52f9d4cac14786a7a971db1b4cf0e6a
+schedule-4,B,"{""start_d"": 34, ""finish_f"": 53, ""on_time"": false}",stop,199,189,9.641,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,6ccef80b454128ddc495c4d37afbcaf7a7a6d59ca48c33b36ad14c3f1178c97c
+window-1,B,"{""minutes"": 260, ""over"": false}",stop,462,210,23.687,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,665a164e8152ed4729cb65df39eef460e3ece59cb8e0be90af9b169f65aa548e
+window-1,A,"{""minutes"": 260, ""over"": false}",stop,397,169,18.734,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,33443739a944a1064e3ace2da96909eaafd7bdeef17c3697157ea019efba373d
+access-1,A,"{""active"": [""P202"", ""P20""], ""repeats"": [""P02"", ""P12""]}",stop,430,182,19.954,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,6d993291a5d207854d3f0d8f1fe198540b8b5c1d832d19abd5f36f0de5bc57f4
+access-1,B,"{""active"": [""P202"", ""P20""], ""repeats"": [""P02"", ""P12""]}",stop,644,223,29.532,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,d7dc84e7b7691a4feac79bdd5d7940897e5bd3e86eaafb9e391240d9c67a9204
+revisions-1,B,"{""released"": [""A1""], ""count"": 1}",stop,357,233,16.813,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,681f48ac2836add0ed68a58a1b5593e6be9a508da3fe1f645090e633ac3aba6e
+revisions-1,A,"{""released"": [""A1""], ""count"": 1}",stop,308,192,14.47,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,223d7649c394be88d289936ec4f892ca745275ce233e8b72abd8d172376f9502
+schedule-1,A,"{""start_d"": 51, ""finish_f"": 94, ""on_time"": true}",stop,156,150,7.625,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,a29bba4b18936f87eef57b3f9e868a54d47218aaf39afc6f6407473b89aa6b07
+schedule-1,B,"{""start_d"": 51, ""finish_f"": 94, ""on_time"": true}",stop,239,191,11.36,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,443dfbd4da3ce29fee88756d8c9439b92be0747ef57366f172b7f836ca4e439c
+payments-1,B,"{""count"": 2, ""net"": 65, ""duplicates"": [""T07""]}",stop,317,213,14.89,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,57c0e569b9e78cd55dff0c664f51c830a1fbba89f126eef0a2993eab6a0b341b
+payments-1,A,"{""count"": 2, ""net"": 65, ""duplicates"": [""T07""]}",stop,213,172,10.61,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,73c646ff532548f266621e09b6d26f6c23104ffb0662a204d88e061c9f8599ad
+window-2,A,"{""minutes"": 246, ""over"": true}",stop,248,169,12.314,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,0466a041cc8e2ecaee35a42b5a6790d9f9ff46211295d71280703e0dcd8acf21
+window-2,B,"{""minutes"": 246, ""over"": true}",stop,419,210,19.766,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,98ab10a166a34006d7df01b60d5cfc875f62a3dfd83799343e73a630f829bd82
+access-2,B,"{""active"": [""P12"", ""P202""], ""repeats"": [""P20"", ""P202""]}",stop,608,224,27.516,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,6aedbe967fc5e71fa9dd4b901c266243018eadb95a5c5a2f6611089ce44831cb
+access-2,A,"{""active"": [""P12"", ""P202""], ""repeats"": [""P20"", ""P202""]}",stop,572,183,26.641,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,5218ddffc6e2d7f73728a4b84c25396f6e92aa2bec206abb8d9e7d33b2b1d17d
+revisions-2,A,"{""released"": [""A11"", ""A1""], ""count"": 2}",stop,395,192,18.062,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,7534b1e9dbc6216655fa1b2cde4b8415b226f1de2524cf922529e77952160e54
+revisions-2,B,"{""released"": [""A11"", ""A1""], ""count"": 2}",stop,441,233,20.609,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,0a3081df121574d48c9ac1b71b040998f233f6cdaf6bd53e0c9eb564d9ed0790
+schedule-2,B,"{""start_d"": 38, ""finish_f"": 83, ""on_time"": true}",stop,197,190,9.453,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,f25b5b228dfc30e5dddef388920190b60be7e3a1e87da577b66c0538096e9de7
+schedule-2,A,"{""start_d"": 38, ""finish_f"": 83, ""on_time"": true}",stop,152,149,7.375,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,601a9f9c976c8cfb7d4fc8c075f0561180ba019f27738202e4dcca763ff3583c
+payments-2,A,"{""count"": 3, ""net"": 121, ""duplicates"": [""T70""]}",stop,126,181,6.297,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,c76333eac0cf75201de1dbeeba9db11a98a77b3cf83e444e1059e73f32e35861
+payments-2,B,"{""count"": 3, ""net"": 121, ""duplicates"": [""T70""]}",stop,197,222,9.515,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,b02284f9e7d487ca122e9a6199d6f338e8d9a0b149f95beff4b10e2601f516a8
+stock-2,A,"{""physical"": 72, ""free"": 69, ""can_fill"": false}",stop,185,158,9.296,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,1bfd19c3e30db338d660ba1e1d76418987c0315472dcb385b8065960cdea85ae
+stock-3,A,"{""physical"": 57, ""free"": 44, ""can_fill"": true}",stop,177,161,8.845,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,74e4297ac43d364953e39f04eb4d3b451766bff4b01218dcecb0fc10f35dead7
+stock-3,B,"{""physical"": 57, ""free"": 44, ""can_fill"": true}",stop,265,202,12.516,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,39b60255573a6b16f99a9759f9a8ec8a2975450adcbd5f5812f6ee39777393c8
+window-3,B,"{""minutes"": 265, ""over"": false}",stop,434,210,20.188,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,b87dd514670f30fa9c18d2420dbcfb55f446aa32465da25167a3123e8b638e7b
+window-3,A,"{""minutes"": 265, ""over"": false}",stop,279,169,13.094,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,876583b017d54ffe4b9bf0d71d7f32398c3f53696bfe8b30c2c1aab85607cb10
+access-3,A,"{""active"": [""P22"", ""P12""], ""repeats"": [""P02"", ""P2""]}",stop,476,178,21.703,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,a6c1b52c1696172e071775361e96660e57cf1c694bca94147874f5817a64353f
+access-3,B,"{""active"": [""P22"", ""P12""], ""repeats"": [""P02"", ""P2""]}",stop,486,219,22.47,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,6f7751bbac5553436c55db401d73cb2aeb618effc171e13581c92b41c3f24ff8
+revisions-3,B,"{""released"": [""A1"", ""A10"", ""A11""], ""count"": 3}",stop,438,231,20.515,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,b27185ef219bb00561ed1c5147822a63df852ddc077c500440da7a1686fe9335
+revisions-3,A,"{""released"": [""A1"", ""A10"", ""A11""], ""count"": 3}",stop,342,190,16.296,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,2f4da77bc4a2542cefff5e3890b7865f7f7aa5f2a9a2266ede9e002798db4da8
+schedule-3,A,"{""start_d"": 43, ""finish_f"": 79, ""on_time"": false}",stop,126,150,6.375,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,13858677dbe0907649f22685adfcc7f25945c47daab853b6ce1c4f6eb0c5c2f7
+schedule-3,B,"{""start_d"": 43, ""finish_f"": 79, ""on_time"": false}",stop,133,191,6.641,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,4acc296931a37cb658f4f9c5f3c280b6625d908d7e2b6a9892ebbe8045667450
+payments-3,B,"{""count"": 3, ""net"": 81, ""duplicates"": [""T17""]}",stop,209,219,10.032,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,2286d73fafb1384efa9325dccf5ada6f30c741b76eb81b48c75398a97cfd5fda
+payments-3,A,"{""count"": 3, ""net"": 81, ""duplicates"": [""T17""]}",stop,219,178,10.468,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,ae065daa68b28da11deec6269cc1f33da432321555e19e28ba80ced991a5bd82
+window-4,A,"{""minutes"": 285, ""over"": false}",stop,300,169,13.875,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,121691840c17e6ca10a52ba95a6ec8bd01231c76f2e1d38fe39f0c241e3c9712
+window-4,B,"{""minutes"": 285, ""over"": false}",stop,491,210,22.876,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,18c6296f587e490240982a7c2ba7116b679452cdac39e5394546d02e65e343ea
+access-4,B,"{""active"": [""P12""], ""repeats"": [""P202"", ""P22"", ""P12""]}",stop,452,225,21.346,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,5951581d24d804c79469d06a87aaf08c9adb5e9f7095cf81d8c12bfe5b292d12
+access-4,A,"{""active"": [""P12""], ""repeats"": [""P202"", ""P22"", ""P12""]}",stop,556,184,25.25,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,656ce8924d7a5aec8728963af07bf1b08042641be3c99ecfab0d8b054b094fc5
+revisions-4,A,"{""released"": [""A11"", ""A1""], ""count"": 2}",stop,443,195,20.485,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,f4f7564472572fbbe2fe32044b28403ef601e6d4d181f997faeec2f6353783ef
+revisions-4,B,"{""released"": [""A1"", ""A11""], ""count"": 2}",stop,530,236,24.593,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,1723269c19c321bbbaeecfabdc5d2a353cf7c45fe379cd3c6331d407e2291ab5
+schedule-4,A,"{""start_d"": 34, ""finish_f"": 53, ""on_time"": false}",stop,122,148,6.078,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,733c53e7ad03584ea6dc0733b5174c2505799b66f5bb4c9a4ab09ce712973727
+payments-4,A,"{""count"": 4, ""net"": 314, ""duplicates"": [""T07"", ""T7""]}",stop,370,187,17.329,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,daf693447caae47e0b92ad6cb4194b45c2e6ea1549dabb2872740e3e96aa9008
+payments-4,B,"{""count"": 4, ""net"": 314, ""duplicates"": [""T07""]}",stop,343,228,15.937,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,6519899cff824b4032ffff27556318d6cc5fae11f6d8b6c6d497e127daf86eed
+payments-4,C,"{""count"":4,""net"":314,""duplicates"":[""T07""]}",stop,299,294,14.703,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,0b7d56663a70916162f5230a9ed745752373c25a9092692398fe1d0d368cfef8
+stock-4,B,"{""physical"": 80, ""free"": 71, ""can_fill"": false}",stop,260,199,12.563,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,7352aab556b07871e28e6a644fab644968da088fdbc1bbabc4ac0e1a8ae1cc79
+stock-4,A,"{""physical"": 80, ""free"": 71, ""can_fill"": false}",stop,198,158,9.484,f8436e78eb4bbb2298ac484f0b3348e790b7dd599c986a31340bbb55a5b0c46e,22e31966cceeb535a84f69d65e4a227a4481a64660e98138d547ea95d01870d8
